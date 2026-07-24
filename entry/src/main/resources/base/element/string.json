@@ -1,0 +1,29 @@
+
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "模块描述"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "入口Ability"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "轻新闻"
+    },
+    {
+      "name": "app_name",
+      "value": "轻新闻"
+    },
+    {
+      "name": "news_list_title",
+      "value": "新闻列表"
+    },
+    {
+      "name": "news_detail_title",
+      "value": "新闻详情"
+    }
+  ]
+}

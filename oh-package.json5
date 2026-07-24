@@ -1,0 +1,13 @@
+
+{
+  "name": "lightnews_harmonyapp",
+  "version": "1.0.0",
+  "description": "Light News HarmonyOS Application",
+  "main": "",
+  "author": "",
+  "license": "",
+  "dependencies": {},
+  "devDependencies": {
+    "@ohos/hypium": "1.0.6"
+  }
+}
